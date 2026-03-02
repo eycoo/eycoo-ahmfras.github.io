@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae - Ahmad Naufal Farras</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #3498db;
+            --text-color: #333;
+            --light-text: #7f8c8d;
+            --bg-color: #f4f7f6;
+            --container-bg: #ffffff;
+        }
+        body {
+            font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background-color: var(--container-bg);
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+        header {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+        }
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent-color);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .header-text {
+            flex: 1;
+        }
+        header h1 {
+            margin: 0 0 10px 0;
+            color: var(--primary-color);
+            font-size: 2.8em;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            font-size: 0.95em;
+        }
+        .contact-info a, .contact-info span {
+            color: var(--secondary-color);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            transition: color 0.2s ease;
+        }
+        .contact-info a:hover {
+            color: var(--accent-color);
+        }
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 8px;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            display: inline-block;
+        }
+        .item {
+            margin-bottom: 25px;
+            padding: 15px;
+            border-radius: 8px;
+            transition: background-color 0.3s ease;
+        }
+        .item:hover {
+            background-color: #f8f9fa;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+        .item-title {
+            font-weight: 700;
+            font-size: 1.15em;
+            color: var(--primary-color);
+        }
+        .item-date {
+            font-size: 0.9em;
+            color: var(--accent-color);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .item-subtitle {
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--secondary-color);
+        }
+        .item ul {
+            margin-top: 0;
+            padding-left: 20px;
+            font-size: 0.95em;
+            color: #555;
+        }
+        .item ul li {
+            margin-bottom: 6px;
+        }
+        .skills, .awards {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 0.95em;
+        }
+        .skills li, .awards li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+        .skills li::before, .awards li::before {
+            content: "•";
+            color: var(--accent-color);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            .contact-info {
+                justify-content: center;
+            }
+            .item-header {
+                flex-direction: column;
+            }
+            .item-date {
+                margin-top: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <img src="foto_diri.jpg" alt="Ahmad Naufal Farras" class="profile-img">
+            <div class="header-text">
+                <h1>Ahmad Naufal Farras</h1>
+                <div class="contact-info">
+                    <a href="mailto:ahmadnaufalfarras5@gmail.com">📧 ahmadnaufalfarras5@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/ahmad-naufal-farras-182327340" target="_blank">🔗 LinkedIn</a>
+                    <a href="https://github.com/eycoo" target="_blank">💻 GitHub</a>
+                    <span>📱 081331383599</span>
+                </div>
+            </div>
+        </header>
+
+        <section>
+            <h2>Experience</h2>
+            
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Pertamina Foundation</span>
+                    <span class="item-date">Oct. 2025 &ndash; Present</span>
+                </div>
+                <div class="item-subtitle">Embedded System Engineer | Indonesia</div>
+                <ul>
+                    <li>Selected as an awardee for the PF Muda program, a competitive social innovation initiative for young leaders.</li>
+                    <li>Engineered a wearable elderly fall detection device using embedded systems to improve rapid response times during accidents.</li>
+                    <li>Designed the hardware architecture and programmed the microcontroller to process accelerometer and gyroscope data for real-time posture analysis.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Innovillage</span>
+                    <span class="item-date">Jan. 2026 &ndash; Present</span>
+                </div>
+                <div class="item-subtitle">AI Engineer | Indonesia</div>
+                <ul>
+                    <li>Secured funding to develop a digital village solution focused on optimizing Tilapia farming.</li>
+                    <li>Engineered a Computer Vision model using Custom CNNs with CBAM attention modules to detect fish diseases and classify health status.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">ITS Challenge</span>
+                    <span class="item-date">Jun. 2025 &ndash; Sept. 2025</span>
+                </div>
+                <div class="item-subtitle">Staff of Data Center | Surabaya, Indonesia</div>
+                <ul>
+                    <li>Managed the collection, validation, and integrity of participant databases for university events.</li>
+                    <li>Optimized data workflows using spreadsheet to ensure efficient information retrieval.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">INCLENATION</span>
+                    <span class="item-date">Jun. 2025 &ndash; Aug. 2025</span>
+                </div>
+                <div class="item-subtitle">Staff of Data Management | Surabaya, Indonesia</div>
+                <ul>
+                    <li>Managed the collection, validation, and integrity of participant databases for university events.</li>
+                    <li>Optimized data workflows using spreadsheet to ensure efficient information retrieval.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Synthetic Data for Indonesian Ethnicities | <em>Stable Diffusion XL, LoRA, Python</em></span>
+                    <span class="item-date">2025</span>
+                </div>
+                <ul>
+                    <li>Engineered a data generation pipeline using <strong>Stable Diffusion XL</strong> to resolve severe class imbalance in Indonesian tribal datasets.</li>
+                    <li>Fine-tuned the model using <strong>Low-Rank Adaptation (LoRA)</strong> to synthesize high-fidelity images that preserve distinct ethnic facial features.</li>
+                    <li>Demonstrated that augmenting the training set improved external classifier (XGBoost/ViT) accuracy</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">TB Cough Detection System (Award Winning) | <em>Deep Learning, LSTM, Audio Processing</em></span>
+                    <span class="item-date">2025</span>
+                </div>
+                <ul>
+                    <li><strong>Winner of Gold Medal at Software Development Division Gemastik XVIII</strong>: Developed a bio-acoustic diagnosis system to detect Tuberculosis from cough sounds.</li>
+                    <li>Implemented a feature extraction pipeline using <strong>MFCCs</strong> and spectral features to capture distinct respiratory patterns.</li>
+                    <li>Designed and trained a <strong>Long Short-Term Memory (LSTM)</strong> network optimized for sequential audio data, achieving high sensitivity in distinguishing TB coughs from healthy subjects.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">CodeSight: Assistive Programming Tool | <em>Computer Vision, YOLOv8, OpenCV</em></span>
+                    <span class="item-date">2025</span>
+                </div>
+                <ul>
+                    <li>Built an accessible learning tool for visually impaired students that translates physical flowchart blocks into executable code via Computer Vision.</li>
+                    <li>Deployed a custom-trained <strong>YOLO model</strong> for real-time object detection, handling variable lighting and block orientations.</li>
+                    <li>Enabled students to learn programming logic independently by providing immediate audio feedback on their physical code arrangements.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Cough Pose Detection & DoA | <em>Computer Vision, Audio Processing</em></span>
+                    <span class="item-date">2025</span>
+                </div>
+                <ul>
+                    <li>Built a validation system combining Direction of Arrival (DoA) audio tracking with visual Pose Detection.</li>
+                    <li>Designed the algorithm to pinpoint and verify the specific individual coughing within a crowded environment.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Honors & Awards</h2>
+            <ul class="awards">
+                <li><strong>Gold Medal</strong>, Software Development Division - Gemastik (2025)</li>
+                <li><strong>1st Winner</strong>, BRIN AIDeaNation (2025)</li>
+                <li><strong>Bronze Medal</strong>, Youth Scientific Work World Innovative Science Project Olympiad (WISPO) (2023)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <ul class="skills">
+                <li><strong>Languages:</strong> Python, SQL, C++</li>
+                <li><strong>Frameworks/Libraries:</strong> PyTorch, TensorFlow, Scikit-Learn, Pandas, OpenCV</li>
+                <li><strong>Developer Tools:</strong> Git, VS Code, Google Colab</li>
+                <li><strong>Soft Skills:</strong> Problem Solving, Teamwork, Time Management</li>
+            </ul>
+        </section>
+
+    </div>
+
+</body>
+</html>
